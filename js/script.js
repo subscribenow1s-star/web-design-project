@@ -254,3 +254,83 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
+// ⑥ レスポンシブデザイン
+const responsive = document.createElement('style');
+
+responsive.textContent = `
+    @media screen and (max-width: 768px) {
+
+        header {
+            flex-direction: column;
+            padding: 15px;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            text-align: center;
+        }
+
+        nav ul {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 15px;
+        }
+
+        nav a {
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .welcome {
+            padding: 40px 15px;
+        }
+
+        .coffee-card,
+        .menu-card {
+            width: 85%;
+        }
+
+        .gallery-item {
+            width: 40%;
+        }
+
+        .gallery-item img {
+            height: 140px;
+        }
+
+        .about-us {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .about-image,
+        .story {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .contact-info {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-form {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .why-us ul {
+            width: 85%;
+            box-sizing: border-box;
+        }
+
+        .lotus-question {
+            min-width: 0;
+        }
+    }
+`;
+
+document.head.appendChild(responsive);
