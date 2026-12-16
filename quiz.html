@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コーヒークイズ - Lotus Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Lotus Coffee</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="about.html">私たちについて</a></li>
+                <li><a href="menu.html">メニュー</a></li>
+                <li><a href="gallery.html">ギャラリー</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+                <li><a href="quiz.html" aria-current="page">クイズ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="about-banner">
+            <h2>コーヒークイズ</h2>
+            <p>コーヒーについて楽しく学びましょう！</p>
+        </section>
+        <section class="lotus-quiz">
+            <form id="lotus-quiz-form">
+                <fieldset class="lotus-question">
+                    <legend>第1問（ラジオボタン）</legend>
+                    <p>カフェラテに使われているものは何ですか？</p>
+                    <label><input type="radio" name="q1" value="a" required> エスプレッソとミルク</label>
+                    <label><input type="radio" name="q1" value="b"> 紅茶とレモン</label>
+                    <label><input type="radio" name="q1" value="c"> コーヒーとオレンジジュース</label>
+                    <p id="lotus-result1" aria-live="polite"></p>
+                </fieldset>
+                <fieldset class="lotus-question">
+                    <legend>第2問（セレクトボックス）</legend>
+                    <label for="lotus-q2">Lotus Coffeeのエスプレッソはいくらですか？</label>
+                    <select id="lotus-q2" name="q2" required>
+                        <option value="">答えを選んでください</option>
+                        <option value="350">350円</option>
+                        <option value="450">450円</option>
+                        <option value="550">550円</option>
+                    </select>
+                    <p id="lotus-result2" aria-live="polite"></p>
+                </fieldset>
+                <fieldset class="lotus-question">
+                    <legend>第3問（入力フォーム）</legend>
+                    <label for="lotus-q3">Lotus Coffeeは午前何時に開店しますか？（数字で入力してください）</label>
+                    <input type="number" id="lotus-q3" name="q3" min="0" max="23" step="1" placeholder="時" required>
+                    <p id="lotus-result3" aria-live="polite"></p>
+                </fieldset>
+                <div class="lotus-quiz-actions">
+                    <button type="submit">答え合わせ</button>
+                    <button type="reset">もう一度挑戦する</button>
+                </div>
+                <p id="lotus-score" class="lotus-quiz-result" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Lotus Coffee. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
